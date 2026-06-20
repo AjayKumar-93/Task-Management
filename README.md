@@ -238,7 +238,19 @@ headers: {
    Authorization: `Bearer ${jwtToken}`
 }
 ```
+---
+# ScreenShots
 
+## Login Page
+<img width="1920" height="1200" alt="Screenshot (29)" src="https://github.com/user-attachments/assets/3801c8b2-c79e-4d40-9e4b-160e6d540c83" />
+
+## Home Page
+<img width="1920" height="1200" alt="Screenshot (27)" src="https://github.com/user-attachments/assets/4b830d90-3a44-40d9-8e4a-49a44e69b57a" />
+
+## Add Task Page
+<img width="1920" height="1200" alt="Screenshot (28)" src="https://github.com/user-attachments/assets/25b0f4ff-eaaf-4e32-9501-39b230613ed3" />
+
+---
 
 # Future Improvements
 
