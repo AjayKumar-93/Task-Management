@@ -4,10 +4,19 @@ const {
   getTasks,
   createTask,
   updateTaskStatus,
-  deleteTask
+  deleteTask,
+  getTaskStats
 } = require('../controllers/taskController');
+const { protect } = require('../middleware/authMiddleware');
 
-// Routes mapping
+// Protect all routes below this line
+router.use(protect);
+
+// Stats route
+router.route('/stats')
+  .get(getTaskStats);
+
+// Tasks routes mapping
 router.route('/')
   .get(getTasks)
   .post(createTask);
